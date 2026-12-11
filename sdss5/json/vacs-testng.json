@@ -1923,7 +1923,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_EFEDS_SPECCOMP/V_SPECCOMP",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10003,
@@ -1954,7 +1958,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_STARFLOW/VERS",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10006,
@@ -1984,7 +1992,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/APMADGICS/VERS/outdir_wu_STAR_PRIOR_TYPE",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10008,
@@ -2021,7 +2033,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_WHITEDWARF/da_white_dwarf_properties/VERS",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10011,
@@ -2055,7 +2071,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_MDWARF/elemental_abundances",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10014,
@@ -2084,7 +2104,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/APOGEE_STARHORSE",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10017,
@@ -2114,7 +2138,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/APOGEE_OCCAM",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": 70,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10024,
@@ -2145,7 +2173,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/SPIDERS_AGN/V_VAC",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10026,
@@ -2177,7 +2209,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_QSOPROP/VERS",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": true,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": 10009,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10030,
@@ -2212,7 +2248,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_QSO_HOST/qms_hg",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10034,
@@ -2245,7 +2285,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_BLAZAR/boss_fermi_redshifts",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10037,
@@ -2278,7 +2322,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_VI/V_VAC",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10005,
@@ -2309,7 +2357,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_STELLAR_AGE/gyro_age",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10018,
@@ -2342,7 +2394,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_YSO/ob-kin",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10020,
@@ -2375,7 +2431,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_MDWARF/mdwarf-contin",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10021,
@@ -2410,7 +2470,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/BOSS_OCCAM",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10022,
@@ -2444,7 +2508,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_MINESWEEPER",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": true,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": 10007,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10027,
@@ -2477,7 +2545,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_RGB/apogee_rgb_nlte_abundances",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10028,
@@ -2508,7 +2580,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_ISM/NaI_ISM",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10029,
@@ -2541,7 +2617,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_WHITEDWARF/da_white_dwarf_binaries/V_VAC",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10031,
@@ -2574,7 +2654,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_WHITEDWARF/eROSITA_CVs",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10032,
@@ -2605,7 +2689,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_ORBITS",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10035,
@@ -2638,7 +2726,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_MDWARF/boss_spectral_activity",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10036,
@@ -2669,7 +2761,11 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_STELLAR_PARAMS/boss_clam",
             "approve": true,
-            "modified": "2026-12-10 16:53:49"
+            "replace": false,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:03:49"
         },
         {
             "id": 10033,
@@ -2707,8 +2803,12 @@
             "www_url": "",
             "datamodel_url": "https://data.sdss.org/datamodel/files/DL1_SDSS_EROSITA/VERS",
             "approve": true,
+            "replace": true,
+            "replaced_vac_id": null,
+            "deprecate": false,
+            "deprecated_vac_id": 10004,
             "modified": "2026-07-30 12:10:01"
         }
     ],
-    "modified": "2026-12-10 16:53:49"
+    "modified": "2026-12-10 17:03:49"
 }
