@@ -1927,7 +1927,40 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
+        },
+        {
+            "id": 10009,
+            "identifier": "SDSS-V VAC 0009",
+            "title": "The Sloan Digital Sky Survey DR19 quasar spectral property catalog",
+            "authors": "Qiaoya Wu, Yue Shen, Sean Morrison, Amy Rankine, Paloma Guetzoyan, Moire Prescott, Kelly Sanderson, Paola Rodriguez Hidalgo, Keith Horne, Scott Anderson, Brian Chu",
+            "category": "Scientific Analysis Catalog",
+            "survey": "BHM",
+            "sas_folder": "/sas/dr19/vac/bhm/qso-properties",
+            "description": "Spectral properties for BHM DR19 quasars, including detailed spectral measurements and derived physical properties",
+            "abstract": "This quasar value-added catalog provides detailed measurements of the spectral properties for 82,363 quasars observed in SDSS-V Data Release 19. This catalog is built upon careful visual inspection of quasar candidate spectra to ensure accurate classifications and correct erroneous pipeline redshifts. Following previous work on <a href=\"https://github.com/QiaoyaWu/sdss4_dr16q_tutorial\">A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16 </a>, see also <a href=\"https://ui.adsabs.harvard.edu/abs/2022ApJS..263...42W/abstract\">Wu & Shen (2022)</a>, we measured the quasar spectral properties using the publicly available code <a href=\"https://github.com/legolason/PyQSOFit\">PyQSOFit</a> with priors for host galaxy decomposition. The catalog includes fundamental spectral parameters such as continuum (e.g., power-law slope) and emission line measurements (e.g., FWHM, EW, peak wavelength), as well as derived physical properties (e.g., virial black hole masses, bolometric luminosities, and systemic redshifts). This catalog serves the extragalactic community with a comprehensive dataset for investigating topics such as supermassive black hole growth, accretion processes, and the co-evolution of quasars and their host galaxies. \r\n\r\nDetailed descriptions of the VAC columns and tutorials are available in the VAC author's GitHub <a href=\"https://github.com/QiaoyaWu/SDSSV_DR19_QSO_VAC\">here</a>. The tutorials are also on the main <a href=\" https://github.com/sdss/dr19_tutorials/tree/main/vac_tutorials\">SDSS DR19 tutorial GitHub page</a>.",
+            "data_releases": [
+                "DR19"
+            ],
+            "publication_ids": null,
+            "object_classes": [
+                "QSO"
+            ],
+            "includes_marvin": false,
+            "includes_cas": true,
+            "cas_table": [
+                "DR19Q_prop"
+            ],
+            "cas_pk": null,
+            "cas_join": null,
+            "www_url": "",
+            "datamodel_url": "https://data.sdss.org/datamodel/files/BHM_QSOPROP/VERS",
+            "approve": true,
+            "replace": false,
+            "replaced_vac_id": 10026,
+            "deprecate": true,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10003,
@@ -1962,7 +1995,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10006,
@@ -1996,7 +2029,40 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
+        },
+        {
+            "id": 10007,
+            "identifier": "SDSS-V VAC 0007",
+            "title": "MINESweeper Stellar Parameters for BOSS Halo Stars",
+            "authors": "Vedant Chandra, Phillip Cargile, Charlie Conroy, Alexander Ji",
+            "category": "Scientific Analysis Catalog",
+            "survey": "MWM",
+            "sas_folder": "/sas/dr19/vac/mwm/minesweeper",
+            "description": "Stellar parameters (including metallicities, alpha abundances, and isochrone distances) for halo stars observed by BOSS, determined by fitting spectro-photometry with the MINESweeper code. ",
+            "abstract": "The <a href=\"https://www.sdss.org/dr19/mwm/programs/halo/\">BOSS halo survey</a> is observing the most distant and the most metal-poor stars in the Milky Way. For these stars in the extremes of parameter distributions, it is important to incorporate all available information about a star when determining its fundamental parameters. The <a href=\"https://github.com/pacargile/MINESweeper\">MINESweeper code</a> fits the BOSS optical spectrum, archival optical--infrared broadband photometry from <a href=\"https://www.cosmos.esa.int/web/gaia/data-release-3\">Gaia DR3</a>, <a href=\"https://www.sdss4.org/dr17/imaging/\">SDSS</a>, <a href=\"https://outerspace.stsci.edu/display/PANSTARRS/Pan-STARRS1+data+archive+home+page\">Pan-STARRS</a>, <a href=\"https://irsa.ipac.caltech.edu/Missions/2mass.html\">2MASS</a>, and <a href=\"https://irsa.ipac.caltech.edu/Missions/wise.html\">WISE</a>, wherever available, and Gaia DR3 parallax, in a Bayesian framework to determine stellar parameters, metallicities, and alpha abundances. Solutions are constrained to physical regimes of parameter space using <a href=\"https://waps.cfa.harvard.edu/MIST/\">MIST</a> isochrones, delivering a global solution with self-consistent isochrone-based distances. Kinematic and orbital parameters are also calculated and provided in the catalog, along with propagated uncertainties on all parameters. \r\n\r\nA full description of MINESweeper is provided in <a href=\"https://ui.adsabs.harvard.edu/abs/2020ApJ...900...28C/abstract\">Cargile et al (2020)</a>, and this particular VAC will be described in Chandra et al (in prep). This pipeline is only run on the subset of BOSS stars that were targeted to be metal-poor, or to reside in the distant outer halo.\r\n",
+            "data_releases": [
+                "DR19"
+            ],
+            "publication_ids": null,
+            "object_classes": [
+                "STAR"
+            ],
+            "includes_marvin": false,
+            "includes_cas": true,
+            "cas_table": [
+                "minesweeper"
+            ],
+            "cas_pk": null,
+            "cas_join": null,
+            "www_url": "",
+            "datamodel_url": "https://data.sdss.org/datamodel/files/MWM_MINESWEEPER",
+            "approve": true,
+            "replace": false,
+            "replaced_vac_id": 10022,
+            "deprecate": true,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10008,
@@ -2037,7 +2103,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10011,
@@ -2075,7 +2141,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10014,
@@ -2108,7 +2174,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10017,
@@ -2142,7 +2208,43 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": 70,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
+        },
+        {
+            "id": 10004,
+            "identifier": "SDSS-V VAC 0004",
+            "title": "Spectral Identification of eROSITA Sources DR19: Optical and X-ray properties",
+            "authors": "Catarina Aydar,  Andrea Merloni and Tom Dwelly",
+            "category": "Alternative Pipeline Catalog",
+            "survey": "SurveyWide",
+            "sas_folder": "/sas/dr19/vac/mos/DL1_SDSS_eROSITA",
+            "description": "Spectral Identification of eROSITA Sources (SPIDERS): SDSS and eROSITA data of targets detected in X-rays by eROSITA and followed-up in the optical with SDSS.",
+            "abstract": "This value added catalog provides data from <a href=\"https://www.sdss.org/dr19/bhm/programs/spiders/\">SPIDERS</a> (Spectral Identification of eROSITA Sources) targets in SDSS DR19, with X-ray data from <a href=\"https://www.mpe.mpg.de/eROSITA\">eROSITA</a>, optical data from SDSS, and some optical/infrared data of public photometric surveys. For each source that was observed in SDSS-V as a target from eROSITA, we provide:\r\n\r\n<ul>\r\n<li>From SDSS: Field, MJD, Catalog ID, Run2D, Target index, Object type, Target flag, Fiber position coordinates, Redshift (with error and warning), Median S/N, Class, Best fit stellar template and properties (spectral type, effective temperature, surface gravity, Ha EW)</li>\r\n<li>From eROSITA: Unique X-ray source identifier, Flux in the full eROSITA band and error, MJD, Morphological classification, Source detection likelihood, X-ray position estimate and positional error</li>\r\n</ul>\r\n\r\nThe VAC consists of two files, with DL1_eROSITA_eRASS1 providing data for each co-add spectrum, and DL1_eROSITA_eRASS1_allepoch providing data for stacked spectra (multiple observations of the same object).\r\n\r\nA detailed description of this VAC is available in section 7.2 of the <a href=\"https://arxiv.org/abs/2507.07093\">SDSS DR19 paper</a>.\r\n",
+            "data_releases": [
+                "DR19"
+            ],
+            "publication_ids": null,
+            "object_classes": [
+                "STAR",
+                "GALAXY",
+                "QUASAR"
+            ],
+            "includes_marvin": false,
+            "includes_cas": true,
+            "cas_table": [
+                "DL1_eROSITA_eRASS1",
+                "DL1_eROSITA_eRASS1_allepoch"
+            ],
+            "cas_pk": null,
+            "cas_join": null,
+            "www_url": "",
+            "datamodel_url": "https://data.sdss.org/datamodel/files/DL1_SDSS_EROSITA/VERS",
+            "approve": true,
+            "replace": false,
+            "replaced_vac_id": 10033,
+            "deprecate": true,
+            "deprecated_vac_id": null,
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10024,
@@ -2177,7 +2279,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10026,
@@ -2213,7 +2315,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": 10009,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10030,
@@ -2252,7 +2354,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10034,
@@ -2289,7 +2391,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10037,
@@ -2326,7 +2428,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10005,
@@ -2361,7 +2463,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10018,
@@ -2398,7 +2500,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10020,
@@ -2435,7 +2537,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10021,
@@ -2474,7 +2576,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10022,
@@ -2512,7 +2614,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": 10007,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10027,
@@ -2549,7 +2651,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10028,
@@ -2584,7 +2686,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10029,
@@ -2621,7 +2723,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10031,
@@ -2658,7 +2760,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10032,
@@ -2693,7 +2795,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10035,
@@ -2730,7 +2832,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10036,
@@ -2765,7 +2867,7 @@
             "replaced_vac_id": null,
             "deprecate": false,
             "deprecated_vac_id": null,
-            "modified": "2026-12-10 17:03:49"
+            "modified": "2026-12-10 17:10:51"
         },
         {
             "id": 10033,
@@ -2810,5 +2912,5 @@
             "modified": "2026-07-30 12:10:01"
         }
     ],
-    "modified": "2026-12-10 17:03:49"
+    "modified": "2026-12-10 17:10:51"
 }
