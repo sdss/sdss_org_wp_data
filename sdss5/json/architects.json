@@ -505,6 +505,13 @@
             "modified": "2021-11-30 11:35:06 -07"
         },
         {
+            "name": "Zachary Way",
+            "comment": "awarded architect status for his work on validation and calibration of the MWM data and his service as the SNC working group chair.",
+            "member_id": 10949,
+            "approved": "2026-12-14 12:10:09 -07",
+            "modified": "2026-12-14 12:10:09 -07"
+        },
+        {
             "name": "Adam Wheeler",
             "comment": "awarded architect status for his role as the Milky Way Mapper Data Product Manager.",
             "member_id": 10355,
@@ -526,5 +533,5 @@
             "modified": "2023-04-11 15:28:15 -06"
         }
     ],
-    "modified": "2026-09-02 10:45:27 MDT"
+    "modified": "2026-12-20 18:03:22 MST"
 }
